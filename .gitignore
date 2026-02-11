@@ -86,3 +86,17 @@ vibe-kanban-cloud/
 
 .jj
 .sisyphus/
+
+# SQLite temp files
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Dev logs
+.dev-logs
+
+# pnpm store
+.pnpm-store/
+
+# Local dev scripts/artifacts
+scripts/clang
