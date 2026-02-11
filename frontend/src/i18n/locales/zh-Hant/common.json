@@ -254,8 +254,8 @@
     "noResults": "找不到結果。",
     "back": "返回",
     "defaultPlaceholder": "輸入命令或搜尋...",
-    "selectBranch": "Select Branch",
-    "selectBranchFor": "Select Branch for {{repoName}}"
+    "selectBranch": "選擇分支",
+    "selectBranchFor": "為 {{repoName}} 選擇分支"
   },
   "chatBox": {
     "variants": "變體",
