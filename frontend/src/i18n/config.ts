@@ -98,6 +98,9 @@ i18n
   .init({
     resources,
     fallbackLng: {
+      'zh-CN': ['zh-Hans'],
+      'zh-SG': ['zh-Hans'],
+      'zh-MY': ['zh-Hans'],
       'zh-TW': ['zh-Hant'],
       'zh-HK': ['zh-Hant'],
       'zh-MO': ['zh-Hant'],
@@ -106,8 +109,17 @@ i18n
     },
     defaultNS: 'common',
     debug: import.meta.env.DEV,
-    // Include 'zh' + Traditional Chinese locales for browser detection
-    supportedLngs: [...SUPPORTED_I18N_CODES, 'zh', 'zh-TW', 'zh-HK', 'zh-MO'],
+    // Include common Chinese locale variants for browser detection
+    supportedLngs: [
+      ...SUPPORTED_I18N_CODES,
+      'zh',
+      'zh-CN',
+      'zh-SG',
+      'zh-MY',
+      'zh-TW',
+      'zh-HK',
+      'zh-MO',
+    ],
     nonExplicitSupportedLngs: true, // Accept zh -> zh-Hans mapping
     load: 'currentOnly', // Load exact language code
 
